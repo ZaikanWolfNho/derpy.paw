@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Derpy Reference</title>
+    <link rel="icon" href="https://file.garden/awaY7OSTIK0Os1z7/nho_icon.png">
+
+    <style>
+        .derpy-img {
+            width: 500px;
+            max-width: 100%;
+            height: auto;
+            cursor: zoom-in;
+            transition: width 0.1s ease;
+        }
+
+        .derpy-img.zoomed {
+            width: 90%;
+            max-width: 1200px;
+            cursor: zoom-out;
+        }
+    </style>
+</head>
+
+<body style="background-color: #0B0B0C; color: white; text-align: center;">
+
+    <img
+        src="https://file.garden/awaY7OSTIK0Os1z7/Derpy.png"
+        alt="Derpy Reference"
+        class="derpy-img"
+        onclick="this.classList.toggle('zoomed')"
+    >
+
+</body>
+</html>
